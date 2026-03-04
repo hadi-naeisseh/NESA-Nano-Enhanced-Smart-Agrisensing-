@@ -1,0 +1,47 @@
+# STM32CubeIDE
+.metadata/
+.settings/
+.cproject
+.project
+STM32CubeIDE/
+
+# Build outputs
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.map
+*.list
+*.elf
+*.hex
+*.bin
+*.axf
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.class
+*.pyc
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# STM32CubeMX generated files (keep .ioc)
+# Uncomment if you want to ignore generated code
+# Drivers/
+# Middlewares/
