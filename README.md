@@ -1,6 +1,6 @@
 # STM32WL55 REYAX LoRa Transmitter
 
-A simplified STM32WL55JC1 application that reads resistance from a Wheatstone bridge sensor via ADC and transmits the data wirelessly to an Arduino UNO via a REYAX RYLR896 LoRa module.
+A simplified STM32WL55JCI6 application that reads resistance from a Wheatstone bridge sensor via ADC and transmits the data wirelessly to an Arduino UNO via a REYAX RYLR896 LoRa module.
 
 ## Overview
 
@@ -12,8 +12,10 @@ This project is based on the STM32CubeWL SubGHz_Phy_PingPong example, simplified
 
 ## Hardware Setup
 
-### STM32WL55JC1 (NUCLEO-WL55JC1)
-- **MCU**: STM32WL55JC1 (915 MHz)
+### STM32WL55JCI6 (NUCLEO-WL55JC1)
+- **MCU**: STM32WL55JCI6 (915 MHz)
+- **Flash**: 256 KB
+- **RAM**: 64 KB
 - **ADC Pin**: PA0 (ADC1_IN0) - configurable
 - **LoRa Configuration**:
   - Frequency: 915 MHz
